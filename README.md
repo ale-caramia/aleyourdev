@@ -1,14 +1,19 @@
-# Hi, I'm Alessandro Caramia 👋
+# Alessandro Caramia
+CTO and Full Stack Developer | Milan, Italy
 
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="300" align="right">
+I design, build, and operate microservices and scalable architectures. My focus is on TypeScript, Go, and Java, with ownership across backend, frontend, infrastructure, CI/CD, and security.
 
-I'm a developer and my goal is to become a full stack developer. I like to learn and use the most popular frameworks today for backend and frontend, such as **Express**, **Angular**, **Spring Boot**, **Next.js**, **Django** and many others. I'm also passionate about video game programming and I've made some projects with **Unity**. 🎮
+## Toolbox
+- Languages: TypeScript, Go, Java, JavaScript, SQL, C#, PHP, Python
+- Backend: Gin, Spring Boot, Nest.js, Express, GraphQL, gRPC, NATS
+- Frontend: Angular, AngularJS, React, Vue.js, Stencil.js, Next.js, Tailwind CSS
+- Data: PostgreSQL, MariaDB, MongoDB
+- Infra and DevOps: Docker, Docker Compose, Kubernetes, GitLab CI/CD, OCI
+- Security: Keycloak, Permify
 
-I want to collaborate in many interesting and innovative projects, and I want to propose my personal projects. 🌟
-
-If you want to know more about me and my work, you can contact me at my [Email](info@aleyour.dev)! 📧
-
-![GitHub followers](https://img.shields.io/github/followers/aleyourdev?style=social)
-[![LinkedIn Connect](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin&style=social)](https://www.linkedin.com/in/aleyourdev/)
-
-Thank you for visiting my profile and have a nice day! 😊
+## Principles
+- End-to-end SDLC ownership
+- Service boundaries (DDD) and scalability by design
+- Performance tuning and large-scale refactoring
+- Requirements analysis and translation into technical plans
+- Structured problem solving and simplification mindset
